@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FPS Wheat Report</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>FPS Wheat Quantity Report</h2>
+
+  <label for="centerSelect">Select Center Name:</label>
+  <select id="centerSelect">
+    <option value="ALL">ALL</option>
+  </select>
+
+  <label for="godownSelect">Select Godown Code:</label>
+  <select id="godownSelect">
+    <option value="ALL">ALL</option>
+  </select>
+
+  <button onclick="filterData()">Filter</button>
+  <button id="downloadBtn" onclick="downloadPDF()">Download as PDF</button>
+
+  <div id="tableContainer"></div>
+
+  <!-- PDF Export Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
